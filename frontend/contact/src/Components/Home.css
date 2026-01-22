@@ -1,0 +1,130 @@
+/* Reset small things */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main home container */
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background: linear-gradient(to right, #f0f4f8, #e2e8f0); /* subtle gradient */
+  min-height: 90vh;
+  gap: 50px;
+  position: relative;
+}
+
+/* Left content */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Main header */
+.header {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+/* Sub header */
+.headertwo {
+  font-size: 1.2rem;
+  color: #334155;
+  line-height: 1.8;
+}
+
+/* Secondary text */
+.headerthree {
+  font-size: 1rem;
+  color: #475569;
+  margin-top: 10px;
+}
+
+/* Button */
+.buttons {
+  width: fit-content;
+  padding: 12px 30px;
+  border: none;
+  background-color: #0ea5e9; /* sky blue */
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(14, 165, 233, 0.4);
+}
+
+.buttons:hover {
+  background-color: #0284c7;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(14, 165, 233, 0.5);
+}
+
+/* Right video section */
+.video {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Video styling */
+.video video {
+  width: 100%;
+  max-width: 650px;
+  border-radius: 16px;
+  border: 8px solid #94a3b8;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.video video:hover {
+  transform: scale(1.02);
+}
+
+/* Decorative overlay (optional, makes video pop) */
+.video::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: calc(100% + 20px);
+  height: calc(100% + 20px);
+  border-radius: 18px;
+  background: rgba(14, 165, 233, 0.1);
+  z-index: -1;
+}
+
+/* Responsive for tablets and mobiles */
+@media (max-width: 1024px) {
+  .home {
+    flex-direction: column-reverse;
+    padding: 40px 20px;
+  }
+
+  .video {
+    margin-bottom: 30px;
+  }
+
+  .header {
+    font-size: 2.2rem;
+  }
+
+  .headertwo {
+    font-size: 1rem;
+  }
+
+  .buttons {
+    padding: 10px 25px;
+  }
+}

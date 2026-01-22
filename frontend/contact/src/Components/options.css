@@ -1,0 +1,30 @@
+.options-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.option-link {
+  text-decoration: none;
+  background-color: #111827;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.option-link i {
+  font-size: 18px;
+}
+
+.option-link:hover {
+  background-color: #2563eb;
+  transform: translateY(-3px);
+}

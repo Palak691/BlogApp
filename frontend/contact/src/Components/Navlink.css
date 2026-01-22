@@ -1,0 +1,156 @@
+/* Reset small things */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar container */
+.blog {
+  width: 100%;
+  background: linear-gradient(to right, #0f172a, #1e293b); /* modern gradient */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Left section */
+.blogs {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Logo area */
+.img {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  text-decoration: none;
+  color: white;
+}
+
+.logo h2 {
+  font-size: 22px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo i {
+  color: #0ea5e9; /* blue accent */
+}
+
+/* Center links (for future use) */
+.links a {
+  text-decoration: none;
+  color: white;
+  margin: 0 15px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s, border-bottom 0.3s;
+  padding-bottom: 2px;
+}
+
+.links a:hover {
+  color: #0ea5e9;
+  border-bottom: 2px solid #0ea5e9;
+}
+
+/* See all blogs link */
+.show {
+  text-decoration: none;
+  color: #0ea5e9;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.show:hover {
+  border-bottom: 2px solid #0ea5e9;
+}
+
+/* Right sidebar (login / welcome / sign-out) */
+.sidebar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Login link */
+.log {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 6px 15px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.log:hover {
+  background-color: white;
+  color: black;
+}
+
+/* Welcome text */
+.sidebar p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #f1f5f9;
+}
+
+/* Sign out button */
+.out {
+  padding: 6px 12px;
+  border: 1px solid #0ea5e9;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #0ea5e9;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.out:hover {
+  background-color: #0ea5e9;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(14, 165, 233, 0.4);
+}
+
+/* Responsive navbar */
+@media (max-width: 768px) {
+  .blog {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .blogs {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .sidebar {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .links a {
+    margin: 0 10px;
+    font-size: 14px;
+  }
+}
